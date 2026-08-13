@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notre histoire — Chaninha's Aura</title>
+<meta name="description" content="Chaninha's Aura est née à Léogâne, Haïti. Découvrez l'histoire et les valeurs derrière chaque pièce faite main.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <nav class="main-nav main-nav--left">
+      <a href="index.html">Accueil</a>
+      <a href="collection.html">Collection</a>
+    </nav>
+    <a href="index.html" class="logo">Chaninha's <span>Aura</span></a>
+    <nav class="main-nav main-nav--right">
+      <a href="histoire.html">Notre histoire</a>
+      <a href="temoignages.html">Témoignages</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">Accueil</a>
+    <a href="collection.html">Collection</a>
+    <a href="histoire.html">Notre histoire</a>
+    <a href="temoignages.html">Témoignages</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="histoire-hero">
+    <div class="container histoire-inner">
+      <div class="histoire-visual reveal" aria-hidden="true">
+        <img src="./beaute.png" alt="" class="image-b">
+      </div>
+      <div class="histoire-text reveal">
+        <p class="eyebrow">Notre histoire</p>
+        <h1 class="section-title" style="text-align:left;margin-bottom:24px;">Née à Léogâne, <em>façonnée</em> à la main</h1>
+        <p>Chaninha's Aura est partie d'une idée simple : le bijou ne devrait jamais être anonyme. Chaque pièce commence sur l'établi, entre le métal encore brut et une idée précise de la femme qui le portera un jour.</p>
+        <p>Nous travaillons en petites séries, sans précipitation, parce qu'un bijou qui dure mérite le temps qu'on lui donne. Rien n'est produit en masse ; tout est pensé pour être gardé, transmis, raconté.</p>
+        <a href="contact.html" class="link-arrow">Nous rencontrer <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="valeurs">
+    <section class="story-gallery">
+
+    <div class="gallery-track">
+
+        <img src="./kal1.png" alt="">
+        <img src="./kal2.png" alt="">
+        <img src="./kal3.png" alt="">
+        <img src="./dame.png" alt="">
+        <img src="./beaute2.png" alt="">
+
+        <!-- duplication pour une boucle infinie -->
+        <img src="./kal1.png" alt="">
+        <img src="./kal2.png" alt="">
+        <img src="./kal3.png" alt="">
+        <img src="./dame.png" alt="">
+        <img src="./beaute2.png" alt="">
+
+    </div>
+
+
+  </section>
+
+  <section class="valeurs">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">L'atelier</p>
+      <h2 class="section-title">Ce qui ne <em>change</em> jamais</h2>
+
+      <div class="valeurs-grid">
+        <div class="valeur reveal">
+          <span class="aura-mark" aria-hidden="true"></span>
+          <h3>Fait main</h3>
+          <p>Chaque pièce passe entre nos mains avant de passer autour de votre cou ou à votre doigt.</p>
+        </div>
+        <div class="valeur reveal">
+          <span class="aura-mark" aria-hidden="true"></span>
+          <h3>Matières nobles</h3>
+          <p>Métaux durables et pierres choisies une à une, pour un éclat qui ne s'efface pas.</p>
+        </div>
+        <div class="valeur reveal">
+          <span class="aura-mark" aria-hidden="true"></span>
+          <h3>Séries limitées</h3>
+          <p>Peu de pièces, produites lentement, pour que porter Aura reste rare et personnel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container reveal">
+      <p class="eyebrow">Découvrir</p>
+      <h2>Voir les pièces disponibles</h2>
+      <p>Chaque famille de bijoux reflète une facette différente de l'atelier.</p>
+      <a href="collection.html" class="btn btn-primary" style="background:var(--or);border-color:var(--or);color:var(--noir);">Voir la collection</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="logo">Chaninha's <span>Aura</span></p>
+      <p>Bijoux fins, façonnés à la main à Léogâne, Haïti.</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="index.html">Accueil</a>
+      <a href="collection.html">Collection</a>
+      <a href="histoire.html">Notre histoire</a>
+      <a href="temoignages.html">Témoignages</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <p class="footer-credit">© <span id="year"></span> Chaninha's Aura. Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

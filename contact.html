@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Chaninha's Aura</title>
+<meta name="description" content="Contactez Chaninha's Aura pour une commande, une question ou pour visiter l'atelier à Léogâne, Haïti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <nav class="main-nav main-nav--left">
+      <a href="index.html">Accueil</a>
+      <a href="collection.html">Collection</a>
+    </nav>
+    <a href="index.html" class="logo">Chaninha's <span>Aura</span></a>
+    <nav class="main-nav main-nav--right">
+      <a href="histoire.html">Notre histoire</a>
+      <a href="temoignages.html">Témoignages</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">Accueil</a>
+    <a href="collection.html">Collection</a>
+    <a href="histoire.html">Notre histoire</a>
+    <a href="temoignages.html">Témoignages</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="contact-page">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Nous écrire</p>
+        <h1>Parlons de <em>votre</em> prochaine pièce</h1>
+        <p>Une question sur une commande, une envie de pièce sur mesure, ou simplement l'envie de visiter l'atelier... <br> Ecrivez-nous.</p>
+
+        <dl class="contact-detail">
+          <dt>Atelier</dt>
+          <dd>Léogâne, Haïti</dd>
+          <dt>Email</dt>
+          <dd>chaninhasaura@gmail.com</dd>
+          <dt>Réponse</dt>
+          <dd>Sous 2 à 3 jours ouvrés</dd>
+        </dl>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="contactName">Nom</label>
+          <input type="text" id="contactName" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="contactSubject">Sujet</label>
+          <input type="text" id="contactSubject" name="subject" placeholder="Ex. Commande, pièce sur mesure...">
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+        <p class="form-message" id="contactFormMessage" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="logo">Chaninha's <span>Aura</span></p>
+      <p>Bijoux fins, façonnés à la main à Léogâne, Haïti.</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="index.html">Accueil</a>
+      <a href="collection.html">Collection</a>
+      <a href="histoire.html">Notre histoire</a>
+      <a href="temoignages.html">Témoignages</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <p class="footer-credit">© <span id="year"></span> Chaninha's Aura. Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
